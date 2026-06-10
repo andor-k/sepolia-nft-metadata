@@ -1,0 +1,19 @@
+{
+  "name": "AKINF BLOCKCHAIN KURUCZ NFT #1234",
+  "description": "This NFT was minted as part of a blockchain course assignment to demonstrate ERC721 smart contract implementation on the Sepolia testnet.",
+  "image": "https://raw.githubusercontent.com/poke/logos/master/placeholders/data.png",
+  "attributes": [
+    {
+      "trait_type": "Course Project",
+      "value": "True"
+    },
+    {
+      "trait_type": "Token ID",
+      "value": "1234"
+    },
+    {
+      "trait_type": "Status",
+      "value": "Deployed"
+    }
+  ]
+}
